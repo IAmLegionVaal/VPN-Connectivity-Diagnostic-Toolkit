@@ -105,3 +105,7 @@ Results may vary with the Windows build, VPN profile type, authentication method
 - [Pester static validation](tests/StaticQuality.Tests.ps1) and [read-only CI workflow](.github/workflows/pester-static-qa.yml).
 
 These case studies are anonymized. Review all commands and check the actual environment before execution. CI passing does **not** mean the original incident is fully remediated.
+
+## Offline evidence analysis (0.1.0-beta.1)
+
+Created by Dewald. See [evidence-analysis](evidence-analysis/README.md) for separately runnable, read-only analysis, synthetic tests and operational runbooks. This addition does not invoke the existing repair scripts. Follow organizational signing policy when running PowerShell.

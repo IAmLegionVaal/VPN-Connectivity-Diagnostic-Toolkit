@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "apex_internal": "answer",
+      "apex_external": "answer",
+      "www_internal": "answer",
+      "www_external": "answer",
+      "apex_answers_equal": false,
+      "www_answers_equal": true,
+      "vpn_connected": true
+    }
+  ]
+}
