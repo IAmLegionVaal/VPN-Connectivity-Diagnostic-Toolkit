@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0-beta.1",
+  "mode": "offline-evidence",
+  "as_of": "2030-01-01T00:00:00+00:00",
+  "results": [
+    {
+      "record_number": 1,
+      "dns_states": {
+        "apex_internal": "answer",
+        "apex_external": "answer",
+        "www_internal": "answer",
+        "www_external": "answer"
+      },
+      "findings": [
+        {
+          "code": "apex_split_answer",
+          "severity": "warning",
+          "explanation": "Different resolver answers observed; split DNS can be intentional and is not itself a fault."
+        },
+        {
+          "code": "apex_www_divergence",
+          "severity": "info",
+          "explanation": "Apex differs while www agrees; validate internal zone ownership and intended web destination."
+        }
+      ]
+    }
+  ],
+  "limitations": "Evidence review only; no live validation or root-cause proof."
+}

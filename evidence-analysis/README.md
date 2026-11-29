@@ -39,3 +39,7 @@ No result establishes a root cause by itself. This beta implements the documente
 ## Optional PowerShell collector
 
 Review the included `Collect-*.ps1` helper and run `Get-Help` for parameters. Collection requires an explicit `-Collect` switch; DNS requests require `-Probe` plus the chosen name and both resolvers. These helpers print normalized JSON only and never save raw provider output. Redirect only to a suitable private local file. Use Windows PowerShell 5.1 or PowerShell 7 on Windows. Provider denial and ambiguous evidence remain unknown. Tests use fake providers and do not establish live hardware/provider compatibility.
+
+## Detailed operating reference
+
+[Operator guide](OPERATOR-GUIDE.md) includes evidence mappings, complete procedures, parameter and exit-code tables, the rule catalogue, troubleshooting and a real CLI-generated [synthetic result](examples/expected-report.json).
